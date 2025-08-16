@@ -1,0 +1,14 @@
+streamlit
+scikit-learn
+pandas
+xgboost
+numpy
+matplotlib
+seaborn
+plotly
+scipy
+joblib
+pyyaml
+requests
+streamlit-aggrid
+gunicorn       
